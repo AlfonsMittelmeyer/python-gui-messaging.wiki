@@ -26,3 +26,6 @@ The Grid Layout
  - [grid again](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/grid-again)
  - [grid at row 0, column 0](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/grid-at-row-0,-column-0)
 
+**Changing grid position**
+
+ - [changing grid position](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/Changing-Grid-Position)
