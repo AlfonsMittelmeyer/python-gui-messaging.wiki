@@ -29,3 +29,9 @@ The Grid Layout
 **Changing grid position**
 
  - [changing grid position](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/Changing-Grid-Position)
+
+**Grid configuration**
+
+ - [normal view and grid cell view](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/normal-view-and-grid-cell-view)
+ - [general grid configuration](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/general-grid-configuration)
+ - [individual grid configuration](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/individual-grid-configuraton)
