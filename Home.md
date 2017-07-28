@@ -3,3 +3,27 @@
 
 ![enter image description here](https://www2.pic-upload.de/img/33627507/guidesigner_new.gif)
 
+Most gui builders offer only one kind of layout.
+
+Most of them offer **place**
+SpecTcl offers **grid**
+
+But the DynTkInter GuiDesigner offers all:
+
+ - **pack**
+ - **place**
+ - **grid**
+
+And the DynTkInter GuiDesigner has the **most advanced grid layout**
+
+The Grid Layout
+---------------
+
+**The first grid**
+
+ - [grid via mouse click](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/grid-via-mouse-click/%22grid%20via%20mouse%20click%22)
+ - [grid like pack](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/grid-like-pack/%22grid%20like%20pack%22)
+ - [from place to grid](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/from-place-to-grid/%22from%20place%20to%20grid%22)
+ - [grid again](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/grid-again)
+ - [grid at row 0, column 0](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/grid-at-row-0,-column-0)
+
