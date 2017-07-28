@@ -41,7 +41,7 @@ It's easy to do, for example:
 
 Interesting is, that the LabelFrame is visible. Normally container widgets have only a size of one pixel, if not something else is configured or if not the grid parameter 'sticky' is set to 'nesw'.
 
-It makes sense, that a container widget is visible. So for container widgets the GuiDesigner sets 'sticky' to 'nesw', when tey are positioned via mouse click.
+It makes sense, that a container widget is visible. So for container widgets the GuiDesigner sets 'sticky' to 'nesw', when they are positioned via mouse click.
 
 ![enter image description here](https://www2.pic-upload.de/img/33623382/img8.gif)
 
