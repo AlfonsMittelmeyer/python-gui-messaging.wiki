@@ -23,7 +23,7 @@ And so very fast, you have this:
 
 Just type the name for a label, press [Enter] and then press the mouse button, if the mouse pointer is already positioned on button 'grid'.
 
-If these labels shall be left-aligned or also right-aligned, then you may do this, via the sticky button
+If these labels shall be left-aligned or also right-aligned, then you may do this via the sticky button
 
 ![enter image description here](https://www2.pic-upload.de/img/33627122/start7.gif)
 
