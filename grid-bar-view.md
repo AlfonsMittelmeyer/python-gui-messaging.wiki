@@ -1,3 +1,6 @@
+**Grid bar view**
+-------------
+
 The grid bar view is the grid cell view with the individual options and additional bars for fast minsize change and for inserting and deleting rows and columns.
 
 **This is the normal view**
