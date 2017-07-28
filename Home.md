@@ -4,7 +4,6 @@
 ![enter image description here](https://www2.pic-upload.de/img/33627507/guidesigner_new.gif)
 
 Most gui builders offer only one kind of layout.
-
 Most of them offer **place**.
 SpecTcl offers **grid**.
 
