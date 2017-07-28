@@ -1,4 +1,5 @@
 **Changing Grid Position**
+--------------------------
 
 Moving a widget from one grid cell to another may simply be performed via mouse move.  The precondition is, that selection by mouse is switched on for inside the container widget.
 
