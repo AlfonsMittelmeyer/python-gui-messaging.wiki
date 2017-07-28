@@ -5,8 +5,8 @@ Moving a widget from one grid cell to another may simply be performed via mouse 
 
 Selection by mouse  will automatically be activated after:
 
- - grid via mouse click
- - grid at row 0, column 0
+ - [grid via mouse click](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/grid-via-mouse-click/%22grid%20via%20mouse%20click%22)
+ - [grid at row 0, column 0](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/grid-at-row-0,-column-0)
 
 Button 'grid' doesn't switch on the mouse selection. The mouse selection may be activated via menu 'Mouse ON'
 
