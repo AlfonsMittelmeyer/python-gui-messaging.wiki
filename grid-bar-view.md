@@ -26,5 +26,5 @@ The grid bar view appears, when the button above the label '**Columns**' is pres
 This view offers:
 
  - fast grid cell size change
- - inserting and deleting of rows and columns
+ - inserting and deleting rows and columns
 
