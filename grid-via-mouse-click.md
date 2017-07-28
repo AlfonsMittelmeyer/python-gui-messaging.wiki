@@ -37,7 +37,7 @@ And then click with the mouse in a grid cell, for example, row 1 and column 0:
 
 It's easy to do, for example:
 
-![enter image description here](https://www2.pic-upload.de/img/33623358/place2.gif)
+![enter image description here](https://www2.pic-upload.de/img/33627643/again5.gif)
 
 Interesting is, that the LabelFrame is visible. Normally container widgets have only a size of one pixel, if not something else is configured or if not the grid parameter 'sticky' is set to 'nesw'.
 
