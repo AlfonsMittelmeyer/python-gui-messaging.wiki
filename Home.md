@@ -5,8 +5,8 @@
 
 Most gui builders offer only one kind of layout.
 
-Most of them offer **place**
-SpecTcl offers **grid**
+Most of them offer **place**.
+SpecTcl offers **grid**.
 
 But the DynTkInter GuiDesigner offers all:
 
