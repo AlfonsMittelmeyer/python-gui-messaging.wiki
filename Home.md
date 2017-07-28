@@ -35,3 +35,4 @@ The Grid Layout
  - [normal view and grid cell view](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/normal-view-and-grid-cell-view)
  - [general grid configuration](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/general-grid-configuration)
  - [individual grid configuration](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/individual-grid-configuraton)
+ - [grid bar view](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/grid-bar-view)
