@@ -49,4 +49,14 @@ And entries for data input may be positioned via mouse click
 
 ![enter image description here](https://www2.pic-upload.de/img/33627182/start14.gif)
 
+**Please note:**
+
+This grid like pack works well in the normal view
+
+![enter image description here](https://www2.pic-upload.de/img/33633740/img39.gif)
+
+but doesn't make sense in connection with a grid cell view, because there are additional widgets inside
+
+![enter image description here](https://www2.pic-upload.de/img/33633774/img40.gif)
+
 
