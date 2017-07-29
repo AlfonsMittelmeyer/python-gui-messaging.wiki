@@ -5,7 +5,7 @@ If we select the checkbutton 'inidiv.' then the grid cell view show additionals 
 
 ![enter image description here](https://www2.pic-upload.de/img/33628968/img6.gif)
 
-The color also has a meaning. This yellow color means, that this row or column has the general grid and may be changed via the minsize, pad, and weight entries of the general grid layout gui. We see, that the column with the sticky button is marked by a convas with it's default color. This means, that there is an individual setting for this column. This is also the reason, why the selectcolor if the 'indiv.' checkbox isn't white. In Linux there would additionally be an orange margin for this checkbox to see. So this checkbox shows also, whether an individual setting exists.
+The color also has a meaning. This yellow color means, that this row or column has the general grid and may be changed via the minsize, pad, and weight entries of the general grid layout gui. We see, that the column with the sticky button is marked by a canvas with it's default color. This means, that there is an individual setting for this column. This is also the reason, why the selectcolor if the 'indiv.' checkbox isn't white. In Linux there would additionally be an orange margin for this checkbox to see. So this checkbox shows also, whether an individual setting exists.
 
 A right mouse button click at this grey canvas shows the individual setting
 
