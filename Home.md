@@ -36,3 +36,4 @@ The Grid Layout
  - [general grid configuration](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/general-grid-configuration)
  - [individual grid configuration](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/individual-grid-configuraton)
  - [grid bar view](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/grid-bar-view)
+ - [fast grid minsize change via movable grid bars](https://github.com/AlfonsMittelmeyer/python-gui-messaging/wiki/fast-grid-minsize-change-via-movable-grid-bars)
