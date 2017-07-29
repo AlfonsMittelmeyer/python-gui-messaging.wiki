@@ -25,7 +25,7 @@ Also comfortable is, that the insert mode takes uniform entries into account
 
 ![enter image description here](https://www2.pic-upload.de/img/33633134/img27.gif)
 
-The new inserted columns have got a size of 80. The red border of the canvasses shows, that these columns have uniform values. And the color of theses canvasses is the same color as the color of the entry field with 'margin'.
+The new inserted columns have got a size of 80. The red border of the canvasses shows, that these columns have uniform values. And the color of these canvasses is the same color as the color of the entry field with 'margin'.
 
 This should mean, that we could change the size of the margins by such an entry
 
@@ -67,7 +67,7 @@ by grid bars
 
 ![enter image description here](https://www2.pic-upload.de/img/33633408/img34.gif)
 
-by mouse wheel or these Toplevel guis, which you get by right mouse button click on a canvass at the right or bottom side
+by mouse wheel or these Toplevel guis, which you get by right mouse button click on a canvas at the right or bottom side
 
 ![enter image description here](https://www2.pic-upload.de/img/33633452/img35.gif)
 
