@@ -21,4 +21,4 @@ Pressing the [Insert] key inserts a row or column.
 
 Pressing the [Delete] key deletes a row or column, but only if there is no widget with grid layout inside.
 
-The insert and delete mode ends, when the mouse pointer enters another bar or when once more the bar is klicked.
+The insert and delete mode ends, when the mouse pointer enters another bar or when once more the bar is clicked.
