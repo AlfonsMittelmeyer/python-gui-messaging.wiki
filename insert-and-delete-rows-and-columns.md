@@ -9,7 +9,7 @@ When the mouse pointer is over such a bar, the bar becomes green.
 
 ![enter image description here](https://www2.pic-upload.de/img/33632882/img20.gif)
 
-After klicking on this bar, it becomes blue
+After clicking on this bar, it becomes blue
 
 ![enter image description here](https://www2.pic-upload.de/img/33632898/img21.gif)
 
