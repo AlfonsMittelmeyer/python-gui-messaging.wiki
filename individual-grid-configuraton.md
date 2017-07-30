@@ -31,7 +31,7 @@ Such small remainings of a canvas can also be seen for column 2 and column 6. Co
 
 ![enter image description here](https://www2.pic-upload.de/img/33629229/img11.gif)
 
-Column 6 has a weight. This is also be shown by the form of the arrow.
+Column 6 has a weight. This is also shown by the form of the arrow.
 
 And there is a purpose. This grid layout gui is in a labelframe without text. And this labelframe has a border. And the right border of the labelframe shall be in one line with the right borders of the other layout parts, e.g. place layout. So the right border shall expand.
 
