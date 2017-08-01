@@ -1,7 +1,7 @@
 **Grid again**
 ------------------------------------------------------------------------
 
-If a widget had a already a grid layout, but when then an unlayout - *grid_remove()* - was done:
+If a widget already had a grid layout, but when then an unlayout - *grid_remove()* - was done:
 
 ![enter image description here](https://www2.pic-upload.de/img/33627265/again1.gif)
 
