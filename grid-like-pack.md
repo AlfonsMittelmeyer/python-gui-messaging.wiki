@@ -3,7 +3,7 @@
 
 ![enter image description here](https://www2.pic-upload.de/img/33626787/start3.gif)
 
-For new created widgets, which don't have layout and didn't have a grid layout before, grid without parameters works like pack.
+For new created widgets, which don't have a layout and didn't have a grid layout before, grid without parameters works like pack.
 
 If you have this:
 
