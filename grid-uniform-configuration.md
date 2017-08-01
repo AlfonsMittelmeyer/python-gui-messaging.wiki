@@ -45,7 +45,7 @@ After inserting the margin for top and bottom, the canvasses show the green colo
 
 ![enter image description here](https://www2.pic-upload.de/img/33633273/img31.gif)
 
-After erasing 'margin' from the column uniform entry field, the column values changed to the general grid column values and the canvasses for the colummns with uniform values 'margin' became green, because these columns may still be changed via the grid layout gui, by changing the entrieys for the rows.
+After erasing 'margin' from the column uniform entry field, the column values changed to the general grid column values and the canvasses for the colummns with uniform values 'margin' became green, because these columns may still be changed via the grid layout gui, by changing the entries for the rows.
 
 ![enter image description here](https://www2.pic-upload.de/img/33633294/img32.gif)
 
