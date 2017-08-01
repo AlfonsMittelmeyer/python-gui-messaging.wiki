@@ -6,7 +6,7 @@ By changing the minsize in this grid configuration all rows and columns seem to 
 
 ![enter image description here](https://www2.pic-upload.de/img/33628884/img4.gif)
 
-Would it look better, it it would be a bit larger? So looks now the normal view :
+Would it look better, if it would be a bit larger? So looks now the normal view :
 
 ![enter image description here](https://www2.pic-upload.de/img/33628920/img5.gif)
 
