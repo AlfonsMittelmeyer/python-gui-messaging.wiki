@@ -2,7 +2,7 @@
 ------------------------------
 ![enter image description here](https://www2.pic-upload.de/img/33628826/img3.gif)
 
-By changing the minsize in this grid configuration all rows and columns seem to change their size. But this seem only so. Only the rows and columns change their size, which have the general grid configuration.
+By changing the minsize in this grid configuration all rows and columns seem to change their size. But this seems only so. Only the rows and columns change their size, which have the general grid configuration.
 
 ![enter image description here](https://www2.pic-upload.de/img/33628884/img4.gif)
 
