@@ -1,7 +1,7 @@
 **Individual Grid Configuraton**
 --------------------------------
 
-If we select the checkbutton 'inidiv.' then the grid cell view show additionals gui elements for changing the configuration of rows and columns individually.
+If we select the checkbutton 'inidiv.' then the grid cell view shows additionals gui elements for changing the configuration of rows and columns individually.
 
 ![enter image description here](https://www2.pic-upload.de/img/33628968/img6.gif)
 
