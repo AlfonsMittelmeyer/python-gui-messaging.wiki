@@ -1,7 +1,9 @@
 **DynTkInter GuiDesigner, the best gui builder for tkinter**
 ----------------------
+**Now Mac compatible**
 
-![enter image description here](https://www2.pic-upload.de/img/33627507/guidesigner_new.gif)
+![enter image description here](https://www2.pic-upload.de/img/33678975/guidesigner.gif)
+*The menu buttons - tkinter menu command items - were not visible for Mac. They are now located in the GUI - here (Linux) just below the menu*
 
 Most gui builders offer only one kind of layout.
 Most of them offer **place**.
