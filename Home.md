@@ -2,7 +2,7 @@
 ----------------------
 **Now Mac compatible**
 
-![http://www.mediafire.com/view/l8283spxn89zyx4/guidesigner.gif/file](https://www.mediafire.com/convkey/4e3e/l8283spxn89zyx44g.jpg)
+![http://www.mediafire.com/view/l8283spxn89zyx4](https://www.mediafire.com/convkey/4e3e/l8283spxn89zyx47g.jpg)
 *The menu buttons - tkinter menu command items - were not visible for Mac. They are now located in the GUI - here (Linux) just below the menu*
 
 Most gui builders offer only one kind of layout.
