@@ -1,6 +1,7 @@
 For example somebody has written some program. This could be a beginners first tkinter python tkinter program.
 
-![enter image description here](https://www2.pic-upload.de/img/33401164/pack0.gif)
+![](https://www2.pic-upload.de/img/33401164/pack0.gif)
+
 
     try:
         import tkinter as tk
@@ -51,7 +52,7 @@ This program now has to be located in the GuiDesigner directory, where also is D
 
 It's the GuiDesigner and it shows, that there is an application with a widget, which name is 'labelframe'. 'labelframe' is also the default name for a LabelFrame, for which no name was given. The orange arrow means, that this is a container widget and that we may look in it, if we press this arrow. Let's do it:
 
-![enter image description here](https://www2.pic-upload.de/img/33401242/pack2.gif)
+![](https://www2.pic-upload.de/img/33401242/pack2.gif)
 
 Now we see that we are inside this widget 'labelframe', that it's really a LabelFrame, that it has a pack layout and that we also could use a place layout instead. Further we see, that there are three widgets with the name 'button'.
 When we select them, we see that they are really buttons and that they have a pack layout. OK, this wasn't interesting, because the application window shows that they are buttons. The question is, which button is which? 
